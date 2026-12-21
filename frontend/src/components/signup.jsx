@@ -32,9 +32,6 @@ const funconfirm = (event) =>
 }
 
 
-
-// ----------------
-
 const createhandling = () => {
 
   setpassError("");
