@@ -12,7 +12,8 @@ const navigate = useNavigate()
 
   useEffect(()=>{
     window.scrollTo(0,0);
-   const unsubscribe =  auth.onAuthStateChanged((user)=>{
+   
+    const unsubscribe = onAuthStateChanged(auth, (user) => {
       if(user){
         navigate("/")
       }

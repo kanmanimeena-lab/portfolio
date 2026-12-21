@@ -33,7 +33,7 @@ const funconfirm = (event) =>
 
 
 
-{/*----------------*/}
+// ----------------
 
 const createhandling = () => {
 
